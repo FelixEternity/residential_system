@@ -1,14 +1,20 @@
 <?php
-$host = 'localhost';
-$db_name = 'test'; // <-- เช็คชื่อฐานข้อมูลตรงนี้ให้ตรงกับ phpMyAdmin
-$username = 'root';
-$password = '';
+// ไฟล์: Database/config.php
+
+// ตั้งค่าการเชื่อมต่อฐานข้อมูล
+$servername = "localhost";
+$username = "root";   // <-- แก้ตรงนี้
+$password = "";    // <-- แก้ตรงนี้
+$dbname = "test";     // <-- แก้ตรงนี้
 
 try {
-    $conn = new PDO("mysql:host=$host;dbname=$db_name;charset=utf8", $username, $password);
+    $conn = new PDO("mysql:host=$servername;dbname=$dbname;charset=utf8", $username, $password);
+    // ตั้งค่าให้แจ้งเตือนเมื่อเกิด Error
     $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 } catch(PDOException $e) {
-    // ถ้าเชื่อมต่อไม่ได้ ให้หยุดทำงานและแสดง Error ทันที
-    die("Connection failed: " . $e->getMessage());
+    // กรณีเชื่อมต่อไม่ได้
+    header('HTTP/1.1 500 Internal Server Error');
+    echo "Connection failed: " . $e->getMessage();
+    exit;
 }
 ?>
