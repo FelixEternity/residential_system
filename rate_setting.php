@@ -1,6 +1,6 @@
-<?php include '../backend/auth_guard.php'; ?>
-<?php include '../Layout/layout_header.php'; ?>
-<?php include '../Layout/layout_sidebar.php'; ?>
+<?php include 'backend/auth_guard.php'; ?>
+<?php include 'Layout/layout_header.php'; ?>
+<?php include 'Layout/layout_sidebar.php'; ?>
 
 <div class="card shadow">
     <div class="card-header bg-secondary text-white">
@@ -78,7 +78,7 @@
     </div>
 </div>
 
-<?php include '../Layout/layout_footer.php'; ?>
+<?php include 'Layout/layout_footer.php'; ?>
 
 <script>
 const thMonthNames = ["", "มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน", "กรกฎาคม", "สิงหาคม", "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"];

@@ -9,7 +9,7 @@ $current_page = basename($_SERVER['PHP_SELF']);
     </div>
     <div class="list-group list-group-flush mt-2">
         
-        <a href="index.php" class="list-group-item list-group-item-action <?php echo ($current_page == 'index.php') ? 'active' : ''; ?>">
+        <a href="dashboard.php" class="list-group-item list-group-item-action <?php echo ($current_page == 'dashboard.php') ? 'active' : ''; ?>">
             <i class="fas fa-chart-pie me-2 fixed-width-icon"></i> แดชบอร์ด
         </a>
         
@@ -73,7 +73,7 @@ $current_page = basename($_SERVER['PHP_SELF']);
                     <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0">
                         <li><hr class="dropdown-divider"></li>
                         <li>
-                            <a class="dropdown-item text-danger" href="#" onclick="logout()">
+                            <a class="dropdown-item text-danger" href="backend/logout.php" onclick="logout()">
                                 <i class="fas fa-sign-out-alt me-2"></i> ออกจากระบบ
                             </a>
                         </li>
